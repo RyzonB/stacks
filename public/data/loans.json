@@ -1,0 +1,17 @@
+[
+  {"id": "l001", "bookId": "b001", "borrower": "Nimal Perera", "borrowedDaysAgo": 3, "returnedDaysAgo": null},
+  {"id": "l002", "bookId": "b003", "borrower": "Aisha Khan", "borrowedDaysAgo": 20, "returnedDaysAgo": null},
+  {"id": "l003", "bookId": "b003", "borrower": "Tom Bennett", "borrowedDaysAgo": 9, "returnedDaysAgo": null},
+  {"id": "l004", "bookId": "b004", "borrower": "Maya Fernando", "borrowedDaysAgo": 16, "returnedDaysAgo": null},
+  {"id": "l005", "bookId": "b004", "borrower": "Leo Grant", "borrowedDaysAgo": 5, "returnedDaysAgo": null},
+  {"id": "l006", "bookId": "b006", "borrower": "Ruwan Silva", "borrowedDaysAgo": 13, "returnedDaysAgo": null},
+  {"id": "l007", "bookId": "b008", "borrower": "Hannah Cole", "borrowedDaysAgo": 1, "returnedDaysAgo": null},
+  {"id": "l008", "bookId": "b011", "borrower": "Dinuka Jayasuriya", "borrowedDaysAgo": 7, "returnedDaysAgo": null},
+  {"id": "l009", "bookId": "b012", "borrower": "Priya Nair", "borrowedDaysAgo": 30, "returnedDaysAgo": 18},
+  {"id": "l010", "bookId": "b014", "borrower": "Sachini Dissanayake", "borrowedDaysAgo": 4, "returnedDaysAgo": null},
+  {"id": "l011", "bookId": "b014", "borrower": "Kavindu Rathnayake", "borrowedDaysAgo": 11, "returnedDaysAgo": null},
+  {"id": "l012", "bookId": "b014", "borrower": "Amara Weerasinghe", "borrowedDaysAgo": 2, "returnedDaysAgo": null},
+  {"id": "l013", "bookId": "b020", "borrower": "Thilina Gunawardena", "borrowedDaysAgo": 17, "returnedDaysAgo": null},
+  {"id": "l014", "bookId": "b013", "borrower": "Nimal Perera", "borrowedDaysAgo": 8, "returnedDaysAgo": null},
+  {"id": "l015", "bookId": "b017", "borrower": "Farhan Cassim", "borrowedDaysAgo": 25, "returnedDaysAgo": 10}
+]
