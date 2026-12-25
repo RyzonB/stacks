@@ -28,7 +28,6 @@ export interface BookInput {
   isbn: string;
   genre: Genre;
   publishedYear: number;
-  totalCopies: number;
 }
 
 // A saved book has all the form details plus an id.

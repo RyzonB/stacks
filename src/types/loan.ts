@@ -1,17 +1,8 @@
-// Stored as "days ago" instead of real dates so the data doesn't look old
-export interface LoanSeed {
-  id: string;
-  bookId: string;
-  borrower: string;
-  borrowedDaysAgo: number;
-  returnedDaysAgo: number | null;
-}
-
+// One loan: who borrowed which book, and when it is due back
 export interface Loan {
   id: string;
-  bookId: string;
+  bookId: string; // matches the id of a book in books.json
   borrower: string;
-  borrowedOn: string;
-  dueOn: string;
-  returnedOn: string | null; // returnedOn is null while the book is still on loan.
+  dueDate: string; // written as year-month-day, like "2026-12-10"
+  returned: boolean; // false while the book is still on loan
 }
